@@ -6,6 +6,8 @@ Module features:
 - The 4-th order EMC filter
 - 200/400W option
 - 18V-72VDC power entry
+- USB for firmware upgrade
+![](https://github.com/elhep/CPCIS-DC-PSU/blob/master/DOC/top.png)
 
 
 
